@@ -3,7 +3,7 @@
 
 ## Favorites from around the web
 _In no particular order:_
-
+- [Bisha Underground](https://bisha.neocities.org) - an independent web archive and digital garden featuring fine art, literature and book notes, essays on media and culture, digital shrines, and interactive web experiments.
 - [gwern.net](https://www.gwern.net/index) - super fun, super detailed personal wiki
 - [Hundred Rabbits](https://100r.co/site/home.html) - wiki
 - [Brendan Schlagel's Personal Canon](https://www.brendanschlagel.com/canon/) - not really a digital garden, but a collection of books, music, art, science, and other sundries that they keep returning to.
