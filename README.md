@@ -36,6 +36,7 @@ These tools are actively being developed and in beta; they all look super exciti
 - [\_Prtcl](https://www.uprtcl.io/) (repo: [uprtcl/spec](https://github.com/uprtcl/spec))
 - [mymind](https://mymind.com/)
 - [digital-garden](https://github.com/rust-adventure/digital-garden) - Content authoring tool with bidirectional links and a built-in markdown renderer written in Rust.
+- [See the Forest Atlas](https://github.com/SeeTForest/seetheforest-obsidian-plugin) - Desktop Obsidian plugin ([Community Plugins](https://community.obsidian.md/plugins/seetheforest-atlas)) that renders local Markdown vault links as an interactive constellation map, exports Personal Knowledge Cards, and includes two star mini-games ([live garden demo](https://perrinyong.com/en/)).
 
 ## Misc.
 _Complementary projects to motivate you._
